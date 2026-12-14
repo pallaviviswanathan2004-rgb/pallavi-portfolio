@@ -54,3 +54,5 @@ Upload the extracted folder to GitHub Pages, Netlify, or Vercel as a static site
 Profile photo: `assets/Pallavi-V-Profile.webp` (used in the homepage hero section).
 
 Customer Churn Prediction update: cover image plus four project evidence screenshots (Predict, Neural Network, Fuzzy Logic, Results).
+
+Latest update (Version 12): Real-Time Air Pollution Monitoring has been moved to project position 5. Its cover and four supplied evidence images are included under assets/.
